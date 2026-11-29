@@ -3,5 +3,7 @@
   "code": "tds-bd08b88cdb",
   "orders": 14,
   "revenue": 2601,
-  "top_item": "samosa"
+  "top_item": "samosa",
+  "version": 2,
+  "currency": "INR"
 }
